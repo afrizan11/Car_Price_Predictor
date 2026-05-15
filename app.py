@@ -497,6 +497,6 @@ st.markdown("""
     Car Price Prediction System &nbsp;·&nbsp;
     Arie Afriza Pahrozan (237006012) &nbsp;·&nbsp;
     <a href="https://github.com/afrizan11" target="_blank" style="color: #4b5563; text-decoration: none; font-weight: 600; border-bottom: 1px dashed #9ca3af;">GitHub</a>
-    <br><br>Data Science Project — CRISP-DM Methodology
+    <br><br>Data Science Project - CRISP-DM Methodology
 </div>
 """, unsafe_allow_html=True)
